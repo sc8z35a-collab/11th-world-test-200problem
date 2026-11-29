@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="期末テストに向けて世界史を一問一答で学習。単元別に練習し、わからなかった問題だけをもう一度。">
+  <title>世界史 一問一答</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#study" aria-label="世界史 一問一答の学習画面">
+        <span class="cards-mark" aria-hidden="true"><span></span></span>
+        <span>世界史 <span class="wordmark-detail">一問一答</span></span>
+      </a>
+      <nav class="navigation" aria-label="メインメニュー">
+        <a href="#study" data-route="study" aria-current="page">学習</a>
+        <a href="#review" data-route="review">復習<span id="review-count" class="nav-count" hidden></span></a>
+        <a href="#record" data-route="record">記録</a>
+      </nav>
+    </div>
+  </header>
+  <p id="storage-notice" class="storage-notice" role="status" hidden>
+    このブラウザでは記録を保存できません。ページを開いている間は学習できます。
+  </p>
+  <main class="shell" id="app">
+    <p class="muted" role="status">問題を読み込んでいます。</p>
+    <noscript><p>一問一答を始めるにはJavaScriptを有効にしてください。</p></noscript>
+  </main>
+  <p class="sr-only" id="announcement" aria-live="polite"></p>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
